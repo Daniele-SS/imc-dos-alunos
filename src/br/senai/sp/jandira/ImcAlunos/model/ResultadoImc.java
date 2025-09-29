@@ -70,20 +70,5 @@ public void exibirResultado(){
 
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 }
 
